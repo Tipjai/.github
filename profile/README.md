@@ -18,7 +18,17 @@ A viewer sends a tip with **“วันนี้สนุกมากเลย!
   <a href="https://photon.tipjai.com/"><img src="https://photon.tipjai.com/img/en-dark/app-live-1200.webp" width="55%" alt="See the scene, preview and audio controls in Photon."></a>
 </p>
 
-[Watch the example](https://docs.tipjai.com/demos/alert.mp4) / [Explore Photon](https://photon.tipjai.com/) / [Compare Thai voices](https://research.tipjai.com/en/voice-lab/#listen)
+[Watch the example](https://docs.tipjai.com/demos/alert.mp4) / [Explore Photon](https://photon.tipjai.com/)
+
+### How clearly can a voice read a Thai tip?
+
+Two speech recognizers transcribed the same 60 Thai alerts from each voice. Each bar shows one voice’s character error rate. Shorter bars mean fewer errors.
+
+<a href="https://research.tipjai.com/en/voice-lab/#listen"><img src="https://raw.githubusercontent.com/Tipjai/.github/main/profile/voice-results.svg" width="100%" alt="Listen to the 33 voices. Error rates range from 5.3% to 35.0%. Tipjai Voice 1 ranks eighth at 6.0%."></a>
+
+Tipjai Voice 1 scored **6.0%** with a 95% interval of 4.6% to 7.5%. Small differences in rank can be too close to call.
+
+[Hear the same alert in all 33 voices](https://research.tipjai.com/en/voice-lab/#listen) / [Read the study from 14 October 2026](https://research.tipjai.com/en/research/thai-tip-alert-benchmark/#results)
 
 ### Build with Tipjai
 

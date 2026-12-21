@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="336" viewBox="0 0 640 336" role="img" aria-labelledby="title desc">
+  <title id="title">Character error rate for 33 voices reading the same 60 Thai tip alerts</title>
+  <desc id="desc">Each bar is one voice, ordered from lowest to highest error rate. Tipjai Voice 1 is eighth at 6.0%. The range is 5.3% to 35.0%. Lower means fewer transcription errors.</desc>
+  <style>
+    .paper { fill: #f7f3ec }
+    text { font-family: "Segoe UI", Arial, sans-serif; font-weight: 600; fill: #193c34 }
+    .scale { font-size: 25px }
+    .rule { stroke: #d9ccb8 }
+    .bars { stroke: #326e60 }
+    .tipjai { stroke: #d24e22 }
+    .accent { fill: #b13b16 }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #1b2724 }
+      text { fill: #fff8e9 }
+      .rule { stroke: #4b5b55 }
+      .bars { stroke: #9bcfc1 }
+      .tipjai { stroke: #ff8861 }
+      .accent { fill: #ff9c78 }
+    }
+  </style>
+  <defs>
+    <linearGradient id="heart" x2=".85" y2="1">
+      <stop stop-color="#ff8149"/><stop offset="1" stop-color="#ec4e7b"/>
+    </linearGradient>
+  </defs>
+  <rect class="paper" width="640" height="336" rx="24"/>
+  <g class="rule" stroke-width="1.5" fill="none">
+    <path d="M24 276H558M24 220H558M248 164H558M449 108H558"/>
+  </g>
+  <g class="scale" text-anchor="end">
+    <text x="618" y="284">0%</text>
+    <text x="618" y="228">10%</text>
+    <text x="618" y="172">20%</text>
+    <text x="618" y="116">30%</text>
+    <text x="559" y="60">35.0%</text>
+  </g>
+  <g text-anchor="middle">
+    <text x="138" y="60" font-size="31" font-weight="700">Tipjai Voice 1</text>
+    <text class="accent" x="138" y="146" style="font: bold 86px Georgia,serif">6.0%</text>
+    <path class="tipjai" d="M162 165Q190 203 145 230M142 209L144 232L167 228" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- A pair of studio headphones around the Tipjai heart. -->
+  <g transform="translate(358 108) rotate(9)" stroke="#173931" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-69 9C-87-112 87-112 69 9" stroke="#183d34" stroke-width="18" fill="none"/>
+    <path d="M-69 7C-87-114 87-114 69 7" stroke="#ffc760" stroke-width="10" fill="none"/>
+    <path d="M-60-41Q-46-68-14-75" fill="none" stroke="#fff2c8"/>
+    <path d="M-68 0Q-100-2-91 31Q-87 57-62 49M68 0Q100-2 91 31Q87 57 62 49" fill="#f2683c"/>
+    <rect x="-77" y="-8" width="28" height="68" rx="12" transform="rotate(-10 -63 26)" fill="#ffc760"/>
+    <rect x="49" y="-8" width="28" height="68" rx="12" transform="rotate(10 63 26)" fill="#ffc760"/>
+    <path d="M-70 6L-66 28M61 7L57 29" stroke="#fff2c8"/>
+    <path d="M0 48C-7 44-42 19-42-4C-42-26-15-33 0-15C15-33 42-26 42-4C42 19 7 44 0 48Z" fill="url(#heart)" stroke="none"/>
+    <path d="M-29 0Q-27-10-19-10" stroke="#fff3db" stroke-width="6" fill="none"/>
+    <path d="M-105-34L-118-44M-105-18L-126-20M103-33L114-48M107-17L127-22" class="tipjai" stroke-width="5"/>
+  </g>
+  <!-- Voice Lab, 14 October 2026. The y2 values are percentages. Rank starts at x=32 and advances by 16. -->
+  <g class="bars" transform="translate(0 276) scale(1 -5.6)" stroke-width="11">
+    <line x1="32" x2="32" y2="5.3"><title>1. Gemini 3.8 Flash TTS Kore, 5.3%</title></line>
+    <line x1="48" x2="48" y2="5.4"><title>2. ElevenLabs v4 Sarah, 5.4%</title></line>
+    <line x1="64" x2="64" y2="5.4"><title>3. ElevenLabs v4 Charlie, 5.4%</title></line>
+    <line x1="80" x2="80" y2="5.7"><title>4. Cartesia Sonic 3.6 Somchai, 5.7%</title></line>
+    <line x1="96" x2="96" y2="5.9"><title>5. ElevenLabs v4 Turbo Sarah, 5.9%</title></line>
+    <line x1="112" x2="112" y2="5.9"><title>6. MiniMax Speech 2.8 HD male 1, 5.9%</title></line>
+    <line x1="128" x2="128" y2="5.9"><title>7. Cartesia Sonic 3.6 Supannee, 5.9%</title></line>
+    <line x1="144" x2="144" y2="6.0" class="tipjai"><title>8. Tipjai Voice 1, 6.0%</title></line>
+    <line x1="160" x2="160" y2="6.2"><title>9. Fish Audio Drama 3, library voice, 6.2%</title></line>
+    <line x1="176" x2="176" y2="6.2"><title>10. Gemini 3.8 Flash Lite TTS Kore †, 6.2%</title></line>
+    <line x1="192" x2="192" y2="6.3"><title>11. Google Neural2-C, 6.3%</title></line>
+    <line x1="208" x2="208" y2="6.3"><title>12. Google Standard-A, 6.3%</title></line>
+    <line x1="224" x2="224" y2="6.3"><title>13. Cartesia Sonic 3.6 Kanya, 6.3%</title></line>
+    <line x1="240" x2="240" y2="6.3"><title>14. Grok Luna, 6.3%</title></line>
+    <line x1="256" x2="256" y2="6.4"><title>15. Microsoft MAI-Voice-2.1 Krit, 6.4%</title></line>
+    <line x1="272" x2="272" y2="6.4"><title>16. Grok Ara, 6.4%</title></line>
+    <line x1="288" x2="288" y2="6.8"><title>17. ElevenLabs v3 Conversational Sarah, 6.8%</title></line>
+    <line x1="304" x2="304" y2="6.9"><title>18. MiniMax Speech 2.8 HD female 1, 6.9%</title></line>
+    <line x1="320" x2="320" y2="7.1"><title>19. Microsoft MAI-Voice-2.1 Flash Harper, 7.1%</title></line>
+    <line x1="336" x2="336" y2="7.2"><title>20. Google Chirp 3 HD Kore, 7.2%</title></line>
+    <line x1="352" x2="352" y2="7.5"><title>21. Google Chirp 3 HD Charon, 7.5%</title></line>
+    <line x1="368" x2="368" y2="7.8"><title>22. Qwen Audio 3.0 TTS Flash, loongjohn, 7.8%</title></line>
+    <line x1="384" x2="384" y2="8.0"><title>23. Microsoft Premwadee, 8.0%</title></line>
+    <line x1="400" x2="400" y2="8.2"><title>24. ElevenLabs v3 Sarah, 8.2%</title></line>
+    <line x1="416" x2="416" y2="8.5"><title>25. Qwen Audio 3.0 TTS Plus, longanlingxin, 8.5%</title></line>
+    <line x1="432" x2="432" y2="8.8"><title>26. Inworld TTS-2 Dennis, 8.8%</title></line>
+    <line x1="448" x2="448" y2="9.2"><title>27. Microsoft Niwat, 9.2%</title></line>
+    <line x1="464" x2="464" y2="11.5"><title>28. Microsoft MAI-Voice-2.1 Harper, 11.5%</title></line>
+    <line x1="480" x2="480" y2="12.4"><title>29. Botnoi 311 (Northern dialect), 12.4%</title></line>
+    <line x1="496" x2="496" y2="16.8"><title>30. Inworld TTS-2 Flash Dennis, 16.8%</title></line>
+    <line x1="512" x2="512" y2="26.7"><title>31. Fish Audio S2.1 Pro, library voice, 26.7%</title></line>
+    <line x1="528" x2="528" y2="30.0"><title>32. HeyGen Voice 1 Nadine, 30.0%</title></line>
+    <line x1="544" x2="544" y2="35.0"><title>33. HeyGen Voice 1 Turbo Nadine, 35.0%</title></line>
+  </g>
+  <g class="scale" text-anchor="middle">
+    <text x="32" y="314">1</text>
+    <text class="accent" x="144" y="314" style="font-weight:800">8</text>
+    <text x="288" y="314">17</text>
+    <text x="416" y="314">25</text>
+    <text x="544" y="314">33</text>
+  </g>
+</svg>
