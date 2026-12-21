@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="228" viewBox="0 0 1250 228" role="img" aria-labelledby="t">
+<title id="t">From a message to a live thank you</title>
+<defs>
+ <linearGradient id="spark" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff7945"/><stop offset="1" stop-color="#ff597b"/></linearGradient>
+ <path id="glint" d="M0-19Q2-2 15 0Q2 2 0 19Q-2 2-15 0Q-2-2 0-19"/>
+ <path id="give" d="M0 31C-3 31-39 7-39-13C-39-36-12-42 0-24C13-42 39-36 39-13C39 7 4 31 0 31Z"/>
+ <pattern id="paper" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M2 3h2" stroke="#d4c9b8" opacity=".56" stroke-width="2"/></pattern>
+</defs>
+<rect width="1250" height="228" fill="#f8f3eb" rx="30"/>
+<rect width="1250" height="228" fill="url(#paper)" rx="30"/>
+<g stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M0 101H84 M190 104C252 104 208 150 273 150S334 72 397 72H463" stroke="#f46c42"/>
+ <path d="M0 167H62Q102 167 112 146 M178 136C249 136 238 83 290 83S369 152 414 152H458" stroke="#367364"/>
+ <path d="M0 55H73 M178 78C233 78 278 181 345 181S396 116 481 116" stroke="#eba735"/>
+ <path d="M540 117H583L598 92L617 151L643 54L669 176L698 80L719 133L732 116H847" stroke="#e8623a"/>
+ <path d="M962 110C1030 110 1017 69 1086 69S1158 175 1250 175" stroke="#387869"/>
+ <path d="M962 135C1057 135 1025 177 1091 177S1165 65 1250 65" stroke="#f46c42"/>
+</g>
+<g transform="translate(131 110) rotate(-9)">
+ <path d="M-66-34Q-66-59-40-59H44Q69-59 69-34V20Q69 45 43 45H-13L-44 69L-43 44Q-66 44-66 20Z" fill="#173e35"/>
+ <path d="M-66-42Q-66-67-40-67H44Q69-67 69-42V12Q69 37 43 37H-13L-44 61L-43 36Q-66 36-66 12Z" fill="#fffdf9" stroke="#1b302b" stroke-width="4"/>
+ <path d="M-37-29H38M-37-4H14" stroke="#1b302b" stroke-width="9" stroke-linecap="round"/>
+</g>
+<g transform="translate(501 110) rotate(9)" stroke="#152f2b" stroke-width="5">
+ <path d="M-49-9V4A49 49 0 0 0 49 4V-9M0 54V75M-28 75H28" fill="none" stroke-linecap="round"/>
+ <rect x="-34" y="-78" width="68" height="118" rx="34" fill="#ffc85a"/>
+ <path d="M-33-40h19M-34-22h19M-34-4h19" stroke-linecap="round"/>
+ <path d="M4-63q14 2 14 17" stroke="#fff4cb" stroke-width="7" stroke-linecap="round" fill="none"/>
+</g>
+<g transform="translate(888 110) rotate(-4)">
+ <rect x="-97" y="-62" width="194" height="145" rx="19" fill="#123f38"/>
+ <rect x="-97" y="-70" width="194" height="145" rx="19" fill="#fcfaf5" stroke="#193c34" stroke-width="5"/>
+ <path d="M-96-38H96" stroke="#193c34" stroke-width="4"/>
+ <path d="M-78-54h2m13 0h2m13 0h2" stroke="#ec6843" stroke-linecap="round" stroke-width="8"/>
+ <path d="M-20-15L26 17L-20 48Z" fill="#276e5c" stroke="#276e5c" stroke-width="8" stroke-linejoin="round"/>
+</g>
+<use href="#give" transform="translate(1127 111) rotate(10) scale(1.67)" fill="url(#spark)"/>
+<path d="M1098 110l17 19 36-39" stroke="white" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<g fill="#f7a323"><use href="#glint" transform="translate(222 41)"/><use href="#glint" transform="translate(1012 41) scale(.8)"/><use href="#glint" transform="translate(1191 37)"/></g>
+<g fill="#f56843"><use href="#glint" transform="translate(765 176) scale(.65)"/><use href="#glint" transform="translate(572 43) scale(.6)"/><use href="#glint" transform="translate(399 193) scale(.7)"/></g>
+</svg>
