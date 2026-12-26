@@ -11,9 +11,11 @@ A viewer sends a tip with **“วันนี้สนุกมากเลย!
 
 <img src="https://raw.githubusercontent.com/Tipjai/.github/main/profile/on-air.svg" width="100%" alt="A message travels through a microphone to a live stream.">
 
-### [คู่มือข้างไมค์ · Tipjai Soundcheck](https://tipjai.github.io/soundcheck/)
+### [วิธีตั้งค่า Tipjai สำหรับไลฟ์](https://tipjai.github.io/soundcheck/)
 
-ลองซ้อมก่อนเปิดกล้อง [อ่านการ์ดใน OBS](https://tipjai.github.io/soundcheck/obs/) · [จัดจอแนวตั้ง](https://tipjai.github.io/soundcheck/scene/) · [เปิดคิววาดรูป](https://tipjai.github.io/soundcheck/queue/)
+- [ให้ข้อความโดเนทขึ้นจอ OBS](https://tipjai.github.io/soundcheck/obs/)
+- [จัดตำแหน่งข้อความเวลาไลฟ์แนวตั้ง](https://tipjai.github.io/soundcheck/scene/)
+- [จำกัดจำนวนคิวรับวาดรูป](https://tipjai.github.io/soundcheck/queue/)
 
 ### Try it yourself
 
